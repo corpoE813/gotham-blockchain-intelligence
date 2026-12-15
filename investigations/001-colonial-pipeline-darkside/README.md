@@ -5,7 +5,9 @@
 **Case study date:** November 2, 2026  
 **Research type:** Open-source blockchain and financial intelligence review  
 **Primary chain:** Bitcoin  
-**Primary explorer used:** Blockchain.com Explorer
+**Blockchain intelligence platform used:** Chainalysis  
+**Public Bitcoin explorer used:** Mempool.space  
+**Additional public explorer referenced:** Blockchain.com Explorer
 
 ## Executive summary
 
@@ -19,7 +21,7 @@ The transaction identifier reviewed was:
 
 The explorer record places the transaction in **Bitcoin block 682,606**, dated **May 8, 2021**. The transaction view reviewed showed **75 BTC in inputs**, **74.99960580 BTC in outputs**, and a **0.00039420 BTC transaction fee**.
 
-The work demonstrates a public-source workflow for pivoting from a government-published investigative account to a reproducible blockchain transaction record. It also illustrates a critical intelligence distinction: on-chain data establishes transaction mechanics and value movement; attribution to a ransomware operation or actor must be grounded in external evidence and clearly attributed to its source.
+The work demonstrates a multi-tool workflow: Chainalysis for blockchain intelligence and tracing analysis, Mempool.space for public Bitcoin transaction and UTXO inspection, and Blockchain.com Explorer as an additional public ledger reference. The workflow pivots from a government-published investigative account to reproducible blockchain records. It also illustrates a critical intelligence distinction: on-chain data establishes transaction mechanics and value movement; attribution to a ransomware operation or actor must be grounded in external evidence and clearly attributed to its source.
 
 ## Investigative question
 
@@ -29,6 +31,8 @@ What can be established from the publicly cited DOJ material and the identified 
 
 The review focused on:
 - The public DOJ announcement and supporting affidavit concerning recovery of Bitcoin associated with the Colonial Pipeline investigation.
+- Chainalysis for blockchain intelligence analysis and tracing of relevant Bitcoin activity.
+- Mempool.space to inspect public transaction, block, input/output, and subsequent-spend details.
 - The specified Bitcoin transaction and its explorer-visible block and transaction details.
 - Inputs, outputs, transaction fee, timestamps/block context, and the traceability of subsequent UTXO movement as available through public explorer views.
 - The distinction between observable blockchain facts and conclusions reported by law enforcement.
@@ -94,9 +98,13 @@ This investigation demonstrates skills relevant to blockchain intelligence and f
 
 The case illustrates how open-source blockchain analysis can complement public cybercrime and financial-crime reporting. A transaction hash provides a durable technical pivot, while government reporting supplies the investigative context. A defensible intelligence product keeps those evidence types separate, makes the method reproducible, and communicates uncertainty explicitly.
 
-## Sources
+## Tools used
 
-See [References and evidence register](references.md).
+- **Chainalysis:** blockchain intelligence platform used during the investigation to support tracing and analysis of relevant Bitcoin activity.
+- **Mempool.space:** public Bitcoin explorer used to inspect transaction and block data and review UTXO activity.
+- **Blockchain.com Explorer:** additional public transaction reference.
+
+See [Methodology](methodology.md) for the workflow and [References and evidence register](references.md) for source links.
 
 ## Disclaimer
 
