@@ -6,10 +6,10 @@ Document a transparent, repeatable public-source workflow for reviewing a Bitcoi
 
 ## Tools actually used
 
-- **Blockchain.com Explorer** — inspect the transaction hash and publicly visible Bitcoin ledger fields.
-- **U.S. Department of Justice public materials** — establish the public investigative context and identify the transaction pivot discussed in the case study.
-
-mempool.space was discussed as an additional public explorer, but is not represented here as a tool used in the completed analysis. Commercial blockchain analytics products, including Chainalysis, were discussed but are not claimed as used.
+- **Chainalysis** — blockchain intelligence platform used to support analysis and tracing of relevant Bitcoin activity.
+- **Mempool.space** — public Bitcoin explorer used to inspect transaction details, block context, inputs, outputs, and subsequent UTXO activity.
+- **Blockchain.com Explorer** — additional public explorer used as a transaction reference.
+- **U.S. Department of Justice public materials** — establish the investigative context and identify the transaction pivot discussed in the case study.
 
 ## Workflow
 
@@ -62,7 +62,7 @@ For each conclusion, label whether it is:
 
 ## Reproducibility
 
-A reviewer can reproduce the central transaction lookup by opening the Blockchain.com Explorer transaction page linked in [references.md](references.md) and comparing the displayed transaction and block fields with the values recorded in the case study.
+A reviewer can reproduce the central transaction lookup using the Mempool.space and Blockchain.com Explorer links in [references.md](references.md), and compare public ledger fields with the values recorded in the case study. Chainalysis was used as the blockchain intelligence platform during the original analysis; access to its workspace or proprietary analytics is not included in this public repository.
 
 ## Analytical limitations
 
