@@ -6,7 +6,7 @@ Document a transparent, repeatable public-source workflow for reviewing a Bitcoi
 
 ## Tools actually used
 
-- **Chainalysis** — blockchain intelligence platform used to support analysis and tracing of relevant Bitcoin activity.
+- **Chainalysis** — blockchain intelligence platform used during the investigation for tracing and analytical pivots.
 - **Mempool.space** — public Bitcoin explorer used to inspect transaction details, block context, inputs, outputs, and subsequent UTXO activity.
 - **Blockchain.com Explorer** — additional public explorer used as a transaction reference.
 - **U.S. Department of Justice public materials** — establish the investigative context and identify the transaction pivot discussed in the case study.
@@ -32,19 +32,25 @@ Record the following fields where available:
 - Transaction fee
 - Referenced input and output transaction identifiers
 
-For this project, the reviewed explorer record showed 75 BTC in inputs, 74.99960580 BTC in outputs, and a 0.00039420 BTC fee, in block 682,606 (May 8, 2021).
+For this project, the reviewed transaction has 2 inputs totaling 75 BTC and 2 outputs totaling 74.99960580 BTC, with a 0.00039420 BTC fee, in block 682,606 (May 8, 2021).
 
-### 4. Follow UTXO flows cautiously
+### 4. Analyze and cross-check
+- Use Chainalysis to support blockchain tracing and examine the transaction's analytical context.
+- Use Mempool.space to independently inspect the public transaction record and follow visible output spends.
+- Use Blockchain.com Explorer as an additional public-ledger reference.
+- Preserve transaction hashes and distinguish platform-generated labels or heuristics from facts directly visible on-chain.
+
+### 5. Follow UTXO flows cautiously
 - Review whether outputs are later spent.
 - Follow subsequent transaction references to understand the movement and splitting or consolidation of value.
 - Record every hop with its transaction ID and source.
 - Avoid treating a likely change output or common-input cluster as conclusive proof of common ownership.
 - Do not assign an exchange, service, or individual identity without a reliable attribution source.
 
-### 5. Correlate, do not conflate
+### 6. Correlate, do not conflate
 Compare ledger observations with the DOJ public account. Attribute claims to the source that made them. A temporal or transactional relationship is not automatically proof of identity, intent, or control.
 
-### 6. Report confidence and limitations
+### 7. Report confidence and limitations
 For each conclusion, label whether it is:
 - Directly observed on-chain.
 - Reported by a named authority or source.
@@ -62,7 +68,7 @@ For each conclusion, label whether it is:
 
 ## Reproducibility
 
-A reviewer can reproduce the central transaction lookup using the Mempool.space and Blockchain.com Explorer links in [references.md](references.md), and compare public ledger fields with the values recorded in the case study. Chainalysis was used as the blockchain intelligence platform during the original analysis; access to its workspace or proprietary analytics is not included in this public repository.
+A reviewer can reproduce the central transaction lookup using the [Mempool.space transaction page](https://mempool.space/tx/0677781a5079eae8e5cbd5e6d9dcc5c02da45351a3638b85c88e5e3ecdc105a7) and the Blockchain.com Explorer link in [references.md](references.md). Chainalysis was used during the investigation for tracing and analytical pivots; its workspace, proprietary labels, and platform outputs are not included in this public repository.
 
 ## Analytical limitations
 
