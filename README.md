@@ -9,7 +9,7 @@ This repository presents investigative case studies, repeatable analytical metho
 ## Investigations
 
 ### Project 001 — Ransomware Payment Tracing: Colonial Pipeline / DarkSide
-A public-source review of the 2021 Colonial Pipeline ransomware incident, focusing on the Bitcoin transaction referenced in U.S. Department of Justice reporting and the associated on-chain evidence.
+A source-led case study of the 2021 Colonial Pipeline ransomware incident, combining Chainalysis investigation workflow with public Bitcoin ledger verification through Mempool.space and Blockchain.com Explorer.
 
 - [Read the case study](investigations/001-colonial-pipeline-darkside/README.md)
 - [Review the methodology](investigations/001-colonial-pipeline-darkside/methodology.md)
