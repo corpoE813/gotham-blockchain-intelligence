@@ -38,7 +38,7 @@ The review focused on:
 - Inputs, outputs, transaction fee, timestamps/block context, and the traceability of subsequent UTXO movement as available through public explorer views.
 - The distinction between observable blockchain facts and conclusions reported by law enforcement.
 
-This is a bounded public-source case study. It does not claim access to private exchange records, KYC data, seized devices, investigative case files, or proprietary blockchain intelligence datasets.
+This is a bounded case study based on public investigative records and blockchain data, alongside the Chainalysis platform used during the analysis. It does not claim access to private exchange records, KYC data, seized devices, or non-public law-enforcement case files. Proprietary Chainalysis workspace data and outputs are not reproduced in this public repository.
 
 ## Key on-chain observation
 
