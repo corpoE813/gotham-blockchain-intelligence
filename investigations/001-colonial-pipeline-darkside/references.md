@@ -15,10 +15,11 @@
    - Use: Public ledger inspection of transaction structure, block context, inputs, outputs, and fee.
    - Recorded values in this case study: block 682,606; May 8, 2021; 75 BTC inputs; 74.99960580 BTC outputs; 0.00039420 BTC fee.
 
-## Tools discussed but not claimed as used
+## Tools used in the investigation
 
-- **mempool.space** — alternative public Bitcoin explorer; discussed as a potential cross-check.
-- **Chainalysis** — commercial blockchain analytics platform; discussed, but not used in the documented analysis.
+- **Chainalysis** — blockchain intelligence platform used to support analysis and tracing of relevant Bitcoin activity. Product access, workspace data, and proprietary outputs are not published in this repository.
+- **Mempool.space** — public Bitcoin explorer used to inspect the transaction and associated public ledger activity.
+- **Blockchain.com Explorer** — additional public explorer reference.
 
 ## Evidence register
 
@@ -26,12 +27,15 @@
 |---|---|---|---|
 | E-001 | DOJ announcement / affidavit | Government source | Investigative context and source-attributed claims |
 | E-002 | Bitcoin transaction hash above | Public blockchain record | Reproducible transaction pivot |
-| E-003 | Blockchain.com transaction view | Public explorer | Transaction and block fields |
+| E-003 | Mempool.space transaction and block views | Public explorer | Transaction, block, and UTXO inspection |
+| E-004 | Chainalysis analysis workflow | Blockchain intelligence platform | Blockchain tracing and analytical pivots |
+| E-005 | Blockchain.com transaction view | Public explorer | Additional transaction reference |
 
 ## Citation and interpretation rules
 
 - Cite DOJ for claims about the government's investigation, seizure, or attribution.
-- Cite the blockchain explorer for ledger-visible transaction details.
+- Cite Mempool.space or Blockchain.com Explorer for ledger-visible transaction details.
+- Describe Chainalysis as a tool used in the analysis, but do not publish or imply access to proprietary workspace data that is not included in this repository.
 - Do not cite the explorer as proof of real-world identity.
 - Do not treat a wallet label, clustering heuristic, or downstream path as conclusive without corroboration.
 - Verify all links and live transaction details before reuse in a formal report.
