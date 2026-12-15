@@ -26,9 +26,7 @@ Each investigation aims to:
 
 ## Tools and sources
 
-**Used in Project 001:** Blockchain.com Explorer; U.S. Department of Justice public reporting.
-
-**Discussed as potential follow-on resources, not represented as tools used in the completed analysis:** mempool.space and commercial blockchain analytics platforms.
+**Used in Project 001:** Chainalysis; Mempool.space; Blockchain.com Explorer; U.S. Department of Justice public reporting.
 
 ## Important limitations
 
