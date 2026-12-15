@@ -2,7 +2,7 @@
 ## Colonial Pipeline / DarkSide
 
 **Project:** Gotham Intelligence Group  
-**Case study date:** November 2, 2026  
+**Case study date:** December 15, 2026  
 **Research type:** Open-source blockchain and financial intelligence review  
 **Primary chain:** Bitcoin  
 **Blockchain intelligence platform used:** Chainalysis  
@@ -21,7 +21,7 @@ The transaction identifier reviewed was:
 
 The explorer record places the transaction in **Bitcoin block 682,606**, dated **May 8, 2021**. The transaction view reviewed showed **75 BTC in inputs**, **74.99960580 BTC in outputs**, and a **0.00039420 BTC transaction fee**.
 
-The work demonstrates a multi-tool workflow: Chainalysis for blockchain intelligence and tracing analysis, Mempool.space for public Bitcoin transaction and UTXO inspection, and Blockchain.com Explorer as an additional public ledger reference. The workflow pivots from a government-published investigative account to reproducible blockchain records. It also illustrates a critical intelligence distinction: on-chain data establishes transaction mechanics and value movement; attribution to a ransomware operation or actor must be grounded in external evidence and clearly attributed to its source.
+The work combines Chainalysis-based blockchain intelligence analysis with public-ledger verification in Mempool.space and Blockchain.com Explorer. The workflow pivots from a government-published investigative account to a reproducible transaction record. It also illustrates a critical intelligence distinction: on-chain data establishes transaction mechanics and value movement; attribution to a ransomware operation or actor must be grounded in external evidence and clearly attributed to its source.
 
 ## Investigative question
 
@@ -34,6 +34,7 @@ The review focused on:
 - Chainalysis for blockchain intelligence analysis and tracing of relevant Bitcoin activity.
 - Mempool.space to inspect public transaction, block, input/output, and subsequent-spend details.
 - The specified Bitcoin transaction and its explorer-visible block and transaction details.
+- Cross-referencing transaction-level observations between Chainalysis and public blockchain explorers.
 - Inputs, outputs, transaction fee, timestamps/block context, and the traceability of subsequent UTXO movement as available through public explorer views.
 - The distinction between observable blockchain facts and conclusions reported by law enforcement.
 
@@ -46,12 +47,28 @@ This is a bounded public-source case study. It does not claim access to private 
 | Transaction ID | `0677781a5079eae8e5cbd5e6d9dcc5c02da45351a3638b85c88e5e3ecdc105a7` |
 | Block | 682,606 |
 | Block date | May 8, 2021 |
-| Inputs shown | 75 BTC |
-| Outputs shown | 74.99960580 BTC |
+| Input count / total | 2 inputs / 75 BTC |
+| Output count / total | 2 outputs / 74.99960580 BTC |
 | Fee shown | 0.00039420 BTC |
-| Explorer | Blockchain.com |
+| Public explorer cross-check | Mempool.space and Blockchain.com |
 
-These values describe the transaction record reviewed in the public explorer. They are not, standing alone, proof of who controlled the input or output addresses.
+These values describe the transaction record reviewed in public explorers. They are not, standing alone, proof of who controlled the input or output addresses.
+
+## Investigation workflow and evidence trail
+
+The sequence below summarizes the documented analytical workflow. It is an evidence-handling diagram, not a claim that the public ledger independently proves actor identity.
+
+```mermaid
+flowchart TD
+    A[DOJ public announcement and affidavit] --> B[Identify transaction pivot]
+    B --> C[Review transaction in Chainalysis]
+    C --> D[Cross-check transaction in Mempool.space]
+    D --> E[Compare public ledger details in Blockchain.com Explorer]
+    E --> F[Document transaction structure and UTXO context]
+    F --> G[Separate ledger observations from source-reported attribution]
+```
+
+**Tool contribution:** Chainalysis was used during the investigation for blockchain intelligence and tracing analysis. Mempool.space and Blockchain.com Explorer provided public-ledger views for transaction-level verification. The repository documents the workflow and reproducible public transaction pivot; it does not publish Chainalysis workspace screenshots, proprietary labels, or non-public platform outputs.
 
 ## Findings and assessment
 
@@ -61,7 +78,7 @@ The DOJ source documents the U.S. government's recovery action and its asserted 
 
 ### 2. The blockchain record provides independently inspectable transaction data
 
-The transaction hash is a reproducible pivot. A reviewer can use it to inspect the transaction's block inclusion, inputs, outputs, and fee using a public Bitcoin explorer. These are properties of the public ledger, not identity claims.
+The transaction hash is a reproducible pivot. A reviewer can inspect its block inclusion, inputs, outputs, and fee using Mempool.space or Blockchain.com Explorer. These are properties of the public ledger, not identity claims.
 
 ### 3. Transaction tracing requires careful interpretation
 
@@ -88,7 +105,7 @@ This investigation demonstrates skills relevant to blockchain intelligence and f
 
 | Assessment area | Confidence | Basis |
 |---|---|---|
-| Transaction hash and visible transaction structure | High for the explorer record reviewed | Public Bitcoin ledger / Blockchain.com Explorer |
+| Transaction hash and visible transaction structure | High for the explorer record reviewed | Public Bitcoin ledger / Mempool.space and Blockchain.com Explorer |
 | Block number and displayed block date | High for the explorer record reviewed | Public Bitcoin ledger / Blockchain.com Explorer |
 | Connection to the Colonial Pipeline investigation | Source-reported | DOJ announcement and supporting affidavit |
 | Real-world identity or control of every address | Not independently established here | Requires corroborating off-chain evidence |
@@ -100,8 +117,8 @@ The case illustrates how open-source blockchain analysis can complement public c
 
 ## Tools used
 
-- **Chainalysis:** blockchain intelligence platform used during the investigation to support tracing and analysis of relevant Bitcoin activity.
-- **Mempool.space:** public Bitcoin explorer used to inspect transaction and block data and review UTXO activity.
+- **Chainalysis:** blockchain intelligence platform used during the investigation for blockchain tracing and analytical pivots. The public case study does not expose proprietary workspace outputs.
+- **Mempool.space:** public Bitcoin explorer used to inspect transaction and block data and review UTXO activity. [Open transaction](https://mempool.space/tx/0677781a5079eae8e5cbd5e6d9dcc5c02da45351a3638b85c88e5e3ecdc105a7).
 - **Blockchain.com Explorer:** additional public transaction reference.
 
 See [Methodology](methodology.md) for the workflow and [References and evidence register](references.md) for source links.
